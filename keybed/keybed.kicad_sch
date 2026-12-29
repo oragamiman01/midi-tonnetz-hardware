@@ -1,0 +1,20 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "51bd509c-4780-4549-9db6-9b658fe8ceb9")
+	(paper "A4")
+	(title_block
+		(title "MIDI-Tonnetz Keybed Module")
+		(date "2026-12-27")
+		(rev "0")
+		(company "Preston Gonzales")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
